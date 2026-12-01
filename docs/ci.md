@@ -2,7 +2,7 @@
 
 De backendpoort draait op een eigen runner, label `loymem-ci`, als tweede
 runnerdienst op dezelfde CI-server als Solven, met hoogstens één job tegelijk.
-Zo verdringt Loymem de runners van Solven niet en kost het geen GitHub-minuten.
+Zo verdringt Cachet de runners van Solven niet en kost het geen GitHub-minuten.
 
 Zolang die runner er niet is, blijft de backendjob wachten. Hij wordt niet stil
 naar GitHub verplaatst: dat kost geld en vraagt eerst toestemming.
@@ -13,7 +13,7 @@ Lokaal: zie `README.md`.
 
 ## Runner aanzetten
 
-1. GitHub, repository `loymem`: **Settings → Actions → Runners → New self-hosted
+1. GitHub, repository `cachet`: **Settings → Actions → Runners → New self-hosted
    runner**, Linux. Kopieer alleen het token uit de regel `./config.sh --url …
    --token XXXX` (een uur geldig).
 2. Op de CI-server, als root, met `docs/ci/runner-installeren.sh`:
@@ -27,7 +27,7 @@ Lokaal: zie `README.md`.
    deelt hij met Solven; die worden niet dubbel aangemaakt.
 3. Op GitHub staat de runner daarna **Idle**, en de wachtende backendjob start.
 
-De server heeft dan drie plekken (twee Solven, één Loymem). Draaien ze alle drie
-tegelijk, dan worden ze trager. Loymem-toetsen duren een paar minuten, dus dat
+De server heeft dan drie plekken (twee Solven, één Cachet). Draaien ze alle drie
+tegelijk, dan worden ze trager. Cachet-toetsen duren een paar minuten, dus dat
 valt mee; terug naar twee kan met `cd /opt/actions-runner-loymem && ./svc.sh stop
 && ./svc.sh uninstall`.

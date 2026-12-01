@@ -1,6 +1,6 @@
 # Koppelingen met boekingssystemen
 
-Elke zaak kan Loymem volledig gebruiken met de boekingslink en de scan aan de
+Elke zaak kan Cachet volledig gebruiken met de boekingslink en de scan aan de
 balie. Een koppeling maakt het werk lichter, nooit mogelijk.
 
 ## Generieke webhook (beschikbaar)

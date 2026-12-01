@@ -1,6 +1,6 @@
-# Masterprompt — Loymem v11 (B2B loyalty en memberships, voor elk boekingssysteem)
+# Masterprompt — Cachet v11 (B2B loyalty en memberships, voor elk boekingssysteem)
 
-Bouw Loymem: de klantbehoudlaag voor barbers en beautyzaken die met hun eigen agenda willen blijven werken.
+Bouw Cachet: de klantbehoudlaag voor barbers en beautyzaken die met hun eigen agenda willen blijven werken.
 
 Drie documenten zijn de functionele basis. Zet ze in de repository onder `docs/spec/`. Bij verschil geldt deze volgorde:
 
@@ -16,9 +16,9 @@ Lever werkende code, geen plan of mock-up. De enige uitzondering is de klikdemo 
 
 ## 1. Positionering
 
-Een digitale stempelkaart is eenvoudig te kopiëren, en Piggy, TAPPI, TapTime en Klantkaart.nl bieden al veel losse functies (productdocument §12). Loymem onderscheidt zich op de combinatie. De eerste vijf punten zijn de onderscheidingshypothese uit het productdocument; die worden in de pilot getoetst en nergens als bewezen of exclusief gepresenteerd. Drie punten komen erbij.
+Een digitale stempelkaart is eenvoudig te kopiëren, en Piggy, TAPPI, TapTime en Klantkaart.nl bieden al veel losse functies (productdocument §12). Cachet onderscheidt zich op de combinatie. De eerste vijf punten zijn de onderscheidingshypothese uit het productdocument; die worden in de pilot getoetst en nergens als bewezen of exclusief gepresenteerd. Drie punten komen erbij.
 
-1. **Van afspraak naar terugkeer.** De zaak stelt per dienst een terugkeerperiode in (knipbeurt: 4 weken); dat werkt vanaf dag één, zonder historie. Heeft een klant minstens drie geregistreerde bezoeken, dan toont Loymem daarnaast zijn eigen ritme ("komt meestal na 3 weken") als suggestie, en de ondernemer kiest of dat ritme leidend wordt. Het systeem verzint nooit een vaste standaard per branche.
+1. **Van afspraak naar terugkeer.** De zaak stelt per dienst een terugkeerperiode in (knipbeurt: 4 weken); dat werkt vanaf dag één, zonder historie. Heeft een klant minstens drie geregistreerde bezoeken, dan toont Cachet daarnaast zijn eigen ritme ("komt meestal na 3 weken") als suggestie, en de ondernemer kiest of dat ritme leidend wordt. Het systeem verzint nooit een vaste standaard per branche.
 2. **Vrije plekken van vandaag vullen.** Zie §7.
 3. **Membershipbeheer voor diensten.** Credits, bezoeken, gebruiksregels, pauzeren, verlengen en duidelijke voorwaarden, die worden opgesteld uit de ingestelde regels en de Nederlandse regels voor verlengen en opzeggen volgen (§8). Het overzicht toont de terugkerende maandomzet, opzeggingen en mislukte betalingen.
 4. **Agenda-onafhankelijk.** De ondernemer houdt zijn boekingssoftware (§6).
@@ -57,9 +57,9 @@ Twijfel je, begin dan met het goedkopere model en schaal op als de uitkomst een 
 
 ## 2b. Ontwerp: luxe en moeiteloos
 
-Een van de belangrijkste eisen. Loymem moet eruitzien alsof de beste productontwerper ter wereld het heeft gemaakt, en zo makkelijk zijn dat een ondernemer en zijn medewerkers het zonder uitleg gebruiken. Een scherm dat werkt maar er gewoon uitziet, is niet af.
+Een van de belangrijkste eisen. Cachet moet eruitzien alsof de beste productontwerper ter wereld het heeft gemaakt, en zo makkelijk zijn dat een ondernemer en zijn medewerkers het zonder uitleg gebruiken. Een scherm dat werkt maar er gewoon uitziet, is niet af.
 
-**Ontwerpsysteem eerst.** Vóór het eerste scherm komt `DESIGN.md` met de ontwerptokens (kleur, typografie, ruimte, hoeken, schaduw, beweging) en de basiscomponenten. Elk scherm gebruikt alleen die tokens; een losse kleur of maat in een component is een fout. Eén beeldtaal voor alles wat Loymem zelf toont.
+**Ontwerpsysteem eerst.** Vóór het eerste scherm komt `DESIGN.md` met de ontwerptokens (kleur, typografie, ruimte, hoeken, schaduw, beweging) en de basiscomponenten. Elk scherm gebruikt alleen die tokens; een losse kleur of maat in een component is een fout. Eén beeldtaal voor alles wat Cachet zelf toont.
 
 **Twee registers.**
 - **De klantkaart is het pronkstuk.** Hij voelt als een premium pas: het merk van de zaak voorop (logo, eigen kleur), rustige diepte, mooie typografie, en een kleine, bevredigende animatie wanneer er een stempel bijkomt of een beloning klaarstaat. Elke zaak kan zijn kaart in een paar tikken op zijn eigen huisstijl zetten, en het ontwerpsysteem zorgt dat elke combinatie mooi blijft (contrast en leesbaarheid worden automatisch bewaakt).
@@ -69,11 +69,11 @@ Een van de belangrijkste eisen. Loymem moet eruitzien alsof de beste productontw
 
 **Bewust niet:** generieke kleurverlopen, glaseffecten, stockillustraties, emoji als iconen, schaduwen op alles, drukke dashboards met tien grafieken, en alles wat eruitziet als een standaard sjabloon.
 
-**Geen enkel AI-kenmerk.** Niets aan Loymem mag verraden dat AI eraan meewerkte; het moet aanvoelen als het werk van een klein, eigenwijs ontwerpteam.
+**Geen enkel AI-kenmerk.** Niets aan Cachet mag verraden dat AI eraan meewerkte; het moet aanvoelen als het werk van een klein, eigenwijs ontwerpteam.
 - *Beeld:* geen paarse of blauw-paarse verlopen, geen gloed of "aurora"-achtergronden, geen glinster- of sterretjesiconen, geen generieke 3D-blobs, geen AI-gegenereerde illustraties of foto's, geen standaard-iconenset zonder aanpassing, geen gelijkvormige kaartjesrasters met een icoon in een rondje. Echte foto's alleen van de zaak zelf; verder typografie, ruimte en de merkkleur.
 - *Tekst:* geen AI-toon. Geen "ontgrendel", "naadloos", "moeiteloos", "tilt naar een hoger niveau", "in de snel veranderende wereld", geen drieslag-opsommingen, geen uitroeptekens, geen emoji, geen gedachtestreepjes als stijlmiddel. Korte zinnen in gewone spreektaal, zoals een barber het zelf zou zeggen. Elke tekst wordt hardop gelezen voordat hij erin gaat.
 - *Product:* geen "AI"-labels, geen assistent-knoppen of chatballonnen. De AI-suggesties uit fase 3 van het productdocument vervallen tot Iwan en Dafna anders besluiten (§13).
-- *Repository:* geen verwijzingen naar AI-hulpmiddelen in commits, pull requests, codecommentaar of documentatie van Loymem; ook geen standaardregels als "Co-Authored-By" of "Generated with". Commits en pull requests staan op naam van het team.
+- *Repository:* geen verwijzingen naar AI-hulpmiddelen in commits, pull requests, codecommentaar of documentatie van Cachet; ook geen standaardregels als "Co-Authored-By" of "Generated with". Commits en pull requests staan op naam van het team.
 - De ontwerpbeoordeling per fase heeft een vaste vraag: "Zou iemand die veel AI-gemaakte sites ziet, hier iets van herkennen?" Is het antwoord ja, dan is het scherm niet af.
 
 **Moeiteloos, toetsbaar:**
@@ -88,7 +88,7 @@ Een van de belangrijkste eisen. Loymem moet eruitzien alsof de beste productontw
 - Elke fase eindigt met een ontwerpbeoordeling op schermafbeeldingen (mobiel en desktop) door een aparte beoordelaar die het werk niet zelf maakte, tegen deze paragraaf en `DESIGN.md`. Wat niet het niveau haalt, wordt verbeterd vóór de fase klaar is.
 - Gebruik de ontwerpskills die in de sessie beschikbaar zijn voor kritiek en afwerking.
 - In de demogesprekken (fase 0) wordt ook gemeten of ondernemers de kaart zonder hulp kunnen inrichten, en wat ze van de uitstraling vinden.
-- Het logo en de huisstijl van Loymem zelf komen van een ontwerper of uit een aparte ontwerpronde (beslissing 1); tot dan een rustig woordmerk, geen zelfgemaakt beeldmerk.
+- Het logo en de huisstijl van Cachet zelf komen van een ontwerper of uit een aparte ontwerpronde (beslissing 1); tot dan een rustig woordmerk, geen zelfgemaakt beeldmerk.
 
 ## 3. Fasering
 
@@ -149,7 +149,7 @@ Waar de specificatie iets opent of in het midden laat, geldt dit.
 
 **Klanttoegang.** De link naar de webkaart is een geheim met lange willekeurige sleutel; wie hem kwijt is, vraagt een nieuwe aan via een eenmalige link per e-mail of sms. Geen wachtwoord voor klanten. Een opnieuw aangevraagde link maakt de oude ongeldig.
 
-**Eén klant, meerdere zaken.** Iemand die bij twee bedrijven op Loymem spaart, heeft twee profielen, elk van één bedrijf. Geen enkel bedrijf ziet dat de klant ook elders klant is, ook niet via hetzelfde telefoonnummer. Een kaartoverzicht voor de klant over meerdere zaken komt pas als daar toestemming en een besluit voor zijn.
+**Eén klant, meerdere zaken.** Iemand die bij twee bedrijven op Cachet spaart, heeft twee profielen, elk van één bedrijf. Geen enkel bedrijf ziet dat de klant ook elders klant is, ook niet via hetzelfde telefoonnummer. Een kaartoverzicht voor de klant over meerdere zaken komt pas als daar toestemming en een besluit voor zijn.
 
 **Gegevens.**
 - Verjaardag alleen dag en maand, alleen als de klant hem zelf opgeeft.
@@ -172,7 +172,7 @@ De specificatie (§6) staat. Aanscherpingen:
 
 De aanvulling staat; de handmatige route is de MVP en werkt zonder agenda-koppeling. Aanscherpingen:
 
-- **Claimen in Loymem, boeken in de agenda.** Een klant claimt de aanbieding eerst in Loymem (het voordeel hoort dan bij hem, niet bij de plek) en gaat daarna naar de boekingslink. Bij de scan na de behandeling ziet de medewerker de geclaimde aanbieding en past hij die één keer toe als het bezoek binnen het aangeboden tijdslot valt. Zo is het effect te herleiden, ook zonder koppeling.
+- **Claimen in Cachet, boeken in de agenda.** Een klant claimt de aanbieding eerst in Cachet (het voordeel hoort dan bij hem, niet bij de plek) en gaat daarna naar de boekingslink. Bij de scan na de behandeling ziet de medewerker de geclaimde aanbieding en past hij die één keer toe als het bezoek binnen het aangeboden tijdslot valt. Zo is het effect te herleiden, ook zonder koppeling.
 - **Gefaseerd versturen is standaard, al in de MVP** (het productdocument zet het in fase 2, maar het hangt niet van een koppeling af). Eerst een kleine groep (standaard 3 klanten per vrije plek), na een instelbare wachttijd de volgende. Zo krijgen niet twintig klanten een aanbieding voor één stoel, en komt de teleurstelling "al vergeven" zelden voor.
 - **Wie eerst.** Volgorde: klanten op de meldlijst die "toe aan bezoek" zijn volgens de terugkeerperiode of hun eigen ritme (onderscheid 1), dan members als de ondernemer dat aanzet, dan de rest van de meldlijst. De ondernemer ziet de volgorde en de reden en kan klanten wegklikken.
 - **Liever punten of een upgrade dan korting.** Standaardvoordeel is extra stempels of een upgrade. Korting kan, maar met een grens per klant (standaard hoogstens één last-minutekorting per 60 dagen), zodat vaste klanten niet leren wachten op korting. Het rapport toont hoeveel last-minuteboekingen van klanten kwamen die die week toch al aan de beurt waren.
@@ -195,10 +195,10 @@ Bovenop specificatie §7, en te laten bevestigen door een jurist vóór er iets 
 
 ## 9. Betalingen, privacy en B2B-afspraken
 
-- **Loymem houdt geen geld van klanten vast.** Een membership of bundel wordt betaald aan de zaak zelf. Standaard via Mollie Connect: elk bedrijf koppelt zijn eigen Mollie-account en ontvangt de betalingen rechtstreeks. Loymem start betalingen en verwerkt de status, maar het geld loopt er niet doorheen. Wijk daar niet van af zonder besluit; geld van anderen vasthouden vraagt een vergunning.
-- **Het abonnement van het bedrijf zelf** (Start, Groei, Premium) is een aparte stroom, van het bedrijf aan Loymem, en raakt de betalingen van de zaak niet.
-- **Rollen in de AVG.** Het bedrijf is verwerkingsverantwoordelijke voor zijn klantgegevens; Loymem is verwerker. Daarvoor zijn nodig vóór het eerste betalende bedrijf: een verwerkersovereenkomst, een lijst van subverwerkers (hosting, e-mail, sms) en een privacyverklaring die het bedrijf aan zijn klanten kan tonen. Concepten in `docs/legal/`, te laten nakijken door een jurist; claim nergens juridische conformiteit.
-- **Eigen gebruik van gegevens.** Loymem gebruikt klantgegevens van een bedrijf alleen voor dat bedrijf. Cijfers over meerdere bedrijven heen (bijvoorbeeld voor productbeslissingen) alleen geaggregeerd en zonder persoonsgegevens, en alleen als de verwerkersovereenkomst dat toestaat.
+- **Cachet houdt geen geld van klanten vast.** Een membership of bundel wordt betaald aan de zaak zelf. Standaard via Mollie Connect: elk bedrijf koppelt zijn eigen Mollie-account en ontvangt de betalingen rechtstreeks. Cachet start betalingen en verwerkt de status, maar het geld loopt er niet doorheen. Wijk daar niet van af zonder besluit; geld van anderen vasthouden vraagt een vergunning.
+- **Het abonnement van het bedrijf zelf** (Start, Groei, Premium) is een aparte stroom, van het bedrijf aan Cachet, en raakt de betalingen van de zaak niet.
+- **Rollen in de AVG.** Het bedrijf is verwerkingsverantwoordelijke voor zijn klantgegevens; Cachet is verwerker. Daarvoor zijn nodig vóór het eerste betalende bedrijf: een verwerkersovereenkomst, een lijst van subverwerkers (hosting, e-mail, sms) en een privacyverklaring die het bedrijf aan zijn klanten kan tonen. Concepten in `docs/legal/`, te laten nakijken door een jurist; claim nergens juridische conformiteit.
+- **Eigen gebruik van gegevens.** Cachet gebruikt klantgegevens van een bedrijf alleen voor dat bedrijf. Cijfers over meerdere bedrijven heen (bijvoorbeeld voor productbeslissingen) alleen geaggregeerd en zonder persoonsgegevens, en alleen als de verwerkersovereenkomst dat toestaat.
 
 ## 10. Rapportage
 
@@ -255,7 +255,7 @@ Productdocument §16 plus wat de code-, markt- en juridische check opleverde. We
 
 | # | Beslissing | Standaard tot er een antwoord is |
 |---|---|---|
-| 1 | Naam en uitstraling | Loymem (besloten 22-11-2026, in plaats van Loyvara), neutraal genoeg voor barbers én beauty. Slogan voorlopig "vaste klanten, vaste omzet", ondertitel "loyalty en memberships, naast je eigen agenda". Iwan registreert loymem.com en loymem.nl; merkregister nakijken vóór een logo |
+| 1 | Naam en uitstraling | Cachet (definitief 24-11-2026; eerder Loyvara, daarna Loymem), neutraal genoeg voor barbers én beauty. Slogan voorlopig "vaste klanten, vaste omzet", ondertitel "loyalty en memberships, naast je eigen agenda". Hoofddomein hellocachet.com, cachetpass.com verwijst door; merkaanvraag loopt in klasse 35 + 42 (klasse 9 bewust niet) |
 | 2 | Starten met Barber Iwan als eerste praktijktest | Ja |
 | 3 | De vijf pilotbedrijven en hun agenda's | Barber Iwan plus vier uit de demogesprekken, minstens één beautyzaak en twee agenda's |
 | 4 | Membershipregels in de eerste versie | Maandmembership met vast aantal bezoeken, maandelijks opzegbaar, credit pas verbruikt na afgerond bezoek |
@@ -266,7 +266,7 @@ Productdocument §16 plus wat de code-, markt- en juridische check opleverde. We
 | 9 | Standaardvoordeel bij last-minute | Extra stempels of upgrade; korting hoogstens één keer per 60 dagen per klant |
 | 10 | Jurist (opzeggen, tegoed, voorwaarden, privacy) en boekhouder (btw) | Niets te koop vóór beide |
 | 11 | Welke boekingssystemen als eerste officiële toegang aanvragen | Die van de pilotbedrijven, na de matrix uit fase 0 |
-| 12 | Rechtsvorm en eigendom van Loymem tussen Iwan en Dafna (wie bezit de code, het domein en het merk, en wie factureert) | Vastleggen vóór het eerste betalende bedrijf en vóór de merkregistratie; tot dan registreert Iwan de domeinen op zijn naam |
+| 12 | Rechtsvorm en eigendom van Cachet tussen Iwan en Dafna (wie bezit de code, het domein en het merk, en wie factureert) | Vastleggen vóór het eerste betalende bedrijf en vóór de merkregistratie; tot dan registreert Iwan de domeinen op zijn naam |
 
 ## 14. Eindrapport
 

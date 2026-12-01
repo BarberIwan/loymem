@@ -28,7 +28,7 @@ from app.models import Business, ConsentPurpose, Customer, OutboxMessage, utcnow
 from app.services import NotFound
 from app.services.owner import set_consent
 
-log = logging.getLogger("loymem.mail")
+log = logging.getLogger("cachet.mail")
 MAX_ATTEMPTS = 5
 PURPOSE = {"campaign": ConsentPurpose.MARKETING, "slot_offer": ConsentPurpose.SLOT_ALERTS}
 for _kind in ("inbox_due_for_visit", "inbox_reward_unused", "review_request"):

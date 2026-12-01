@@ -10,10 +10,10 @@ from app.api.deps import csrf_guard
 from app.api.routes import api
 from app.services import DomainError
 
-log = logging.getLogger("loymem")
+log = logging.getLogger("cachet")
 
 app = FastAPI(
-    title="Loymem",
+    title="Cachet",
     version="0.1.0",
     dependencies=[Depends(csrf_guard)],
     docs_url=None,

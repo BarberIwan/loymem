@@ -2,7 +2,7 @@
 
 The owner releases a slot by hand; no calendar connection is needed.
 
-- Claim in Loymem, book in the calendar. The benefit belongs to the customer who
+- Claim in Cachet, book in the calendar. The benefit belongs to the customer who
   claimed, and is applied once at the scan after the visit, only when the visit
   falls inside the offered slot.
 - Staged sending: a small group first (default 3), the next group only after a

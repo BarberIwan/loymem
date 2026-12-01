@@ -60,14 +60,14 @@ def main() -> None:
         owner = StaffMember(
             business_id=b.id,
             name="Iwan",
-            email="eigenaar@demo.loymem.nl",
+            email="eigenaar@demo.hellocachet.com",
             role=Role.OWNER,
             password_hash=hash_password(PASSWORD),
         )
         staff = StaffMember(
             business_id=b.id,
             name="Ray",
-            email="medewerker@demo.loymem.nl",
+            email="medewerker@demo.hellocachet.com",
             role=Role.STAFF,
             password_hash=hash_password(PASSWORD),
         )

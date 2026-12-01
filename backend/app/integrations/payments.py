@@ -1,6 +1,6 @@
-"""The payment provider seen from Loymem: the business's own account.
+"""The payment provider seen from Cachet: the business's own account.
 
-Loymem never holds customer money. It starts payments in the business's own
+Cachet never holds customer money. It starts payments in the business's own
 account (Mollie Connect by default) and reads their status back. The only
 implementation lives in ``mollie.py``; tests use ``FakeProvider``.
 """
