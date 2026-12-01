@@ -52,7 +52,6 @@ from app.models import (
     SlotBenefit,
     SlotStatus,
     StaffMember,
-    utcnow,
 )
 from app.security import hash_password, issue_session, verify_password
 from app.services import (
@@ -758,7 +757,7 @@ def list_slots(ctx: Manager, db: Db) -> list[dict[str, object]]:
 @api.get("/slots/freed")
 def freed_slots(ctx: Manager, db: Db) -> list[dict[str, object]]:
     """Times that came free in the booking system (cancelled or moved), to offer."""
-    return booking_mail.freed_slots(db, ctx.business.id, utcnow())
+    return booking_mail.freed_slots(db, ctx.business.id)
 
 
 @api.post("/slots", status_code=201)
