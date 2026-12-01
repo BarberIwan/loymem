@@ -8,7 +8,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale } from "next-intl/server";
 
 export const metadata: Metadata = {
-  title: "Loymem",
+  title: "Cachet",
   description: "Vaste klanten, vaste omzet.",
   robots: { index: false, follow: false },
 };

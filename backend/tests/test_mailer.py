@@ -64,7 +64,7 @@ def smtp(monkeypatch: pytest.MonkeyPatch) -> type[FakeSMTP]:
     monkeypatch.setattr(smtplib, "SMTP", FakeSMTP)
     s = get_settings()
     monkeypatch.setattr(s, "email_delivery", "smtp")
-    monkeypatch.setattr(s, "mail_from_address", "post@loymem.example")
+    monkeypatch.setattr(s, "mail_from_address", "post@cachet.example")
     return FakeSMTP
 
 

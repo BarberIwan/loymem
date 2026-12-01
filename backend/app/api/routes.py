@@ -393,7 +393,7 @@ def export(ctx: Owner, db: Db) -> StreamingResponse:
     return StreamingResponse(
         buf,
         media_type="application/zip",
-        headers={"Content-Disposition": f'attachment; filename="loymem-{ctx.business.slug}.zip"'},
+        headers={"Content-Disposition": f'attachment; filename="cachet-{ctx.business.slug}.zip"'},
     )
 
 

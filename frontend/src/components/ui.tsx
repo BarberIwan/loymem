@@ -101,7 +101,7 @@ export function EmptyState({ title, body, example, action }: { title: string; bo
 export function Wordmark() {
   return (
     <Link href="/" className={s.wordmark}>
-      Loymem
+      Cachet
     </Link>
   );
 }

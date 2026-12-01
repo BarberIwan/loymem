@@ -1,6 +1,6 @@
 {
   "common": {
-    "wordmark": "Loymem",
+    "wordmark": "Cachet",
     "signOut": "Sign out",
     "save": "Save",
     "saved": "Saved",
@@ -237,7 +237,7 @@
     "daysValue": "{count, plural, one {# day} other {# days}}",
     "custom": "Own colour",
     "reviewTitle": "Reviews",
-    "reviewHint": "After every visit Loymem asks the customer for a review. Only customers who want mail from you; the mail carries an unsubscribe link.",
+    "reviewHint": "After every visit Cachet asks the customer for a review. Only customers who want mail from you; the mail carries an unsubscribe link.",
     "reviewUrl": "Review link",
     "reviewUrlHint": "The “write a review” link from your Google business profile. Leave it empty for no review requests.",
     "reviewDays": "Rest between two requests (days)",

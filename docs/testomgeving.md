@@ -11,7 +11,7 @@ wijst, en Docker. De CI-server is daar niet voor bedoeld: die draait toetsen.
 
 1. Log in op de server als root: `ssh root@<adres-van-de-server>`.
 2. Installeer Docker: `curl -fsSL https://get.docker.com | sh`.
-3. Haal de code op: `git clone https://github.com/BarberIwan/loymem.git /opt/platform`
+3. Haal de code op: `git clone https://github.com/BarberIwan/cachet.git /opt/platform`
    (de repository is privé: maak op GitHub een *fine-grained token* met alleen
    leesrecht op deze repository en gebruik dat als wachtwoord).
 4. `cd /opt/platform/deploy && cp env.example .env && nano .env`. Vul in:

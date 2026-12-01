@@ -33,7 +33,7 @@
 
 set -euo pipefail
 
-REPO_URL="https://github.com/BarberIwan/loymem"
+REPO_URL="https://github.com/BarberIwan/cachet"
 LABEL="loymem-ci"
 RUNNER_USER="runner"
 # Een tweede runner op dezelfde server: een eigen map en een eigen naam, zelfde

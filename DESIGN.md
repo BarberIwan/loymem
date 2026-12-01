@@ -1,6 +1,6 @@
-# Loymem ontwerpsysteem
+# Cachet ontwerpsysteem
 
-Eén beeldtaal voor alles wat Loymem toont. Elke kleur, maat, hoek, schaduw en
+Eén beeldtaal voor alles wat Cachet toont. Elke kleur, maat, hoek, schaduw en
 beweging komt uit `frontend/src/styles/tokens.css`. Een losse waarde in een
 component is een fout; `test_no_raw_colour_or_spacing_outside_tokens` vindt hem.
 

@@ -1,7 +1,7 @@
 """Memberships and visit bundles (phase 1d).
 
 Rules from §8 and §9:
-- Loymem holds no customer money: payments run in the business's own account.
+- Cachet holds no customer money: payments run in the business's own account.
 - Every condition is visible before purchase; the purchase records the accepted
   ``terms_version`` and is refused when the customer saw an older version.
 - A membership bought online is cancelled online from the card, in one step,

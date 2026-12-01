@@ -1,4 +1,4 @@
-# Loymem
+# Cachet
 
 Vaste klanten, vaste omzet. Loyalty en memberships naast je eigen agenda.
 
