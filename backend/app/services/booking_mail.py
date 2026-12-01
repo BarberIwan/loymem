@@ -259,8 +259,11 @@ def upcoming_customer_ids(db: Session, business_id: uuid.UUID, now: datetime) ->
     return {r for r in rows if r is not None}
 
 
-def freed_slots(db: Session, business_id: uuid.UUID, now: datetime) -> list[dict[str, object]]:
+def freed_slots(
+    db: Session, business_id: uuid.UUID, now: datetime | None = None
+) -> list[dict[str, object]]:
     """Cancelled or moved-away times still ahead, at least an hour from now."""
+    now = now or utcnow()
     rows = db.scalars(
         select(Appointment)
         .where(
